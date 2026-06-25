@@ -3,20 +3,15 @@
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
 
-A pure-Python, lightweight replacement for the ecflow Python API used to
-generate [ecFlow](https://confluence.ecmwf.int/display/ECFLOW/) `.def`
-definition files.
+A pure-Python, lightweight replacement for the ecflow Python API used to generate [ecFlow](https://confluence.ecmwf.int/display/ECFLOW/) workflow definition files (`.def`).
 
-The official `ecflow` Python package is a C++ extension that can be difficult
-to install in some environments. `light-ecflow` provides the small subset of
-the API that is needed to build suites and write `.def` files, with no native
-dependencies.
+The official `ecflow` Python package is a C++ extension that can be difficult to install in some environments. 
+`light-ecflow` provides the small subset of the API that is needed to build suites and write `.def` files, with no native dependencies.
 
 ## Features
 
 - Pure Python, no C++ compiler or ecflow binary required.
-- Familiar API: `Defs`, `Suite`, `Family`, `Task`, `Trigger`, `RepeatDate`,
-  `Clock`, etc.
+- Familiar API: `Defs`, `Suite`, `Family`, `Task`, `Trigger`, `RepeatDate`, `Clock`, etc.
 - Writes ecFlow-compatible `.def` text files.
 - Easy to install and extend.
 
@@ -104,8 +99,8 @@ defs = Defs(
 
 ### Compound triggers
 
-A node can only have one trigger. Use `add_part_trigger` to build a compound
-expression:
+A node can only have one trigger. 
+Use `add_part_trigger` to build a compound expression:
 
 ```python
 task = Task("t2")
@@ -146,9 +141,8 @@ t1 == complete or t4 == complete and t5 == active or t7 == active
 - `Clock`
 - `DState`
 
-Only the features needed to generate `.def` files are implemented. Advanced
-ecFlow runtime features such as `cron`, `autocancel`, and `zombie` handling are
-out of scope.
+Only the features needed to generate `.def` files are implemented. 
+Advanced ecFlow runtime features such as `cron`, `autocancel`, and `zombie` handling are out of scope.
 
 ## Development
 
@@ -160,10 +154,10 @@ python -m pytest
 
 ## License
 
-`light-ecflow` is licensed under the Apache License 2.0. See [LICENSE](LICENSE)
-for details.
+`light-ecflow` is licensed under the Apache License 2.0. 
+See [LICENSE](LICENSE) for details.
 
 ## Acknowledgments
 
-This project is inspired by the ECMWF [ecFlow](https://confluence.ecmwf.int/display/ECFLOW/)
-software. It is not affiliated with or endorsed by ECMWF.
+This project is inspired by the ECMWF [ecFlow](https://confluence.ecmwf.int/display/ECFLOW/) software. 
+It is not affiliated with or endorsed by ECMWF.
