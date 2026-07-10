@@ -1,7 +1,12 @@
 # light-ecflow
 
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
+![Maturity-Archived](https://img.shields.io/badge/Maturity-Archived-FE7D37)
+
+> [!IMPORTANT]
+> This project has been archived and is no longer maintained.
+> It is kept available for historical reference.
+> 
+> Please use [cemc-oper/takflow](https://github.com/cemc-oper/takflow) instead.
 
 A pure-Python, lightweight replacement for the ecflow Python API used to generate [ecFlow](https://confluence.ecmwf.int/display/ECFLOW/) workflow definition files (`.def`).
 
